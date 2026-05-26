@@ -1,0 +1,1 @@
+LangChain 原理深度剖析：从基础概念到高级应用:https://zhuanlan.zhihu.com/p/1913406555199636935

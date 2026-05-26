@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "专题01 数与式",
+    "module_count": 4,
+    "modules": [
+      {
+        "name": "知识模块一：实数的有关概念及计算",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块二：整式及因式分解",
+        "kp_count": 5
+      },
+      {
+        "name": "知识模块三：分式",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块四：二次根式",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题02  方程与不等式",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块一：一次方程(组)",
+        "kp_count": 8
+      },
+      {
+        "name": "知识模块三：一元二次方程",
+        "kp_count": 6
+      },
+      {
+        "name": "知识模块四：一次不等式(组)",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题03 平面直角坐标系与函数",
+    "module_count": 4,
+    "modules": [
+      {
+        "name": "知识模块一：平面直角坐标系",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块二：点的坐标特征与变换",
+        "kp_count": 4
+      },
+      {
+        "name": "知识模块三：  坐标方法的简单应用",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块四： 函数",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题04  一次函数",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块一 一次函数的相关概念",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块二一次函数的图象与性质",
+        "kp_count": 5
+      },
+      {
+        "name": "知识模块三一次函数的应用",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题05 反比例函数",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块三：反比例系数k  的几何意义",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块四 反比例函数与一次函数综合",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块五  反比例函数的实际应用",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题06  二次函数",
+    "module_count": 5,
+    "modules": [
+      {
+        "name": "知识模块一：二次函数的相关概念",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块二：二次函数的图象与性质",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块三 二次函数与a,b,c  之间的关系",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块四二次函数与方程、不等式",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块五二次函数的应用",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题07  图形的初步认识",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：几何图形基础",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：相交线",
+        "kp_count": 3
+      }
+    ]
+  },
+  {
+    "topic": "专题08 三角形及全等三角形",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：三角形",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：全等三角形",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题09 特殊三角形(含勾股定理)",
+    "module_count": 4,
+    "modules": [
+      {
+        "name": "知识模块一：等腰三角形",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：等边三角形",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块三：直角三角形",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块四：勾股定理",
+        "kp_count": 4
+      }
+    ]
+  },
+  {
+    "topic": "专题10 相似三角形",
+    "module_count": 4,
+    "modules": [
+      {
+        "name": "知识模块一：比例线段及其性质",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块二：平行线分线段成比例",
+        "kp_count": 1
+      },
+      {
+        "name": "知识模块三：相似三角形的性质与判定",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块四：位似图形",
+        "kp_count": 1
+      }
+    ]
+  },
+  {
+    "topic": "专题11 锐角三角函数",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块一：锐角三角函数",
+        "kp_count": 4
+      },
+      {
+        "name": "知识模块二：解直角三角形",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块三：解直角三角形的应用",
+        "kp_count": 4
+      }
+    ]
+  },
+  {
+    "topic": "专题12  多边形与平行四边形",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：多边形",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块二：平行四边形",
+        "kp_count": 3
+      }
+    ]
+  },
+  {
+    "topic": "专题13 特殊平行四边形",
+    "module_count": 6,
+    "modules": [
+      {
+        "name": "02盘 · 基础知识：甄选核心知识逐项分解，基础不丢分。(3大模块知识梳理) 知识模块一：矩形的性质与判定",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块二：菱形的性质与判定",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块三：正方形的性质与判定",
+        "kp_count": 0
+      },
+      {
+        "name": "知识模块一：矩形",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块二：菱形",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块三：正方形",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题14  圆的概念及性质",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：圆的相关概念",
+        "kp_count": 5
+      },
+      {
+        "name": "知识模块二：圆的相关性质",
+        "kp_count": 5
+      }
+    ]
+  },
+  {
+    "topic": "专题15  与圆有关的位置关系",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块一：与圆有关的位置关系",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：与切线有关的知识",
+        "kp_count": 2
+      },
+      {
+        "name": "知识模块三：三角形的外接圆与内切圆",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题16  与圆有关的计算",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：正多边形与圆",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：弧长与扇形面积",
+        "kp_count": 3
+      }
+    ]
+  },
+  {
+    "topic": "专题17  图形的平移，旋转与轴对称",
+    "module_count": 3,
+    "modules": [
+      {
+        "name": "知识模块一：图形的平移",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块二：图形的旋转",
+        "kp_count": 3
+      },
+      {
+        "name": "知识模块三：图形的轴对称与中心对称",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题18 投影与视图",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：投影",
+        "kp_count": 4
+      },
+      {
+        "name": "知识模块二：视图",
+        "kp_count": 2
+      }
+    ]
+  },
+  {
+    "topic": "专题19统计与概率",
+    "module_count": 2,
+    "modules": [
+      {
+        "name": "知识模块一：统计",
+        "kp_count": 4
+      },
+      {
+        "name": "知识模块二：概率",
+        "kp_count": 3
+      }
+    ]
+  }
+]
